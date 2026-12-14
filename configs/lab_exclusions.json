@@ -1,0 +1,9 @@
+{
+  "profile_name": "dev-toolchain-lab",
+  "read_only_audit": true,
+  "paths": [
+    "C:\\Builds\\target",
+    "D:\\github_parsed"
+  ],
+  "tamper_protection_check": true
+}
